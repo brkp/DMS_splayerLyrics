@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Settings.Widgets
+import qs.DCommon.Widgets
 
 // Settings panel for SPlayer Lyrics.
 // Loaded in two contexts:
@@ -93,7 +94,7 @@ Column {
             anchors.verticalCenter: parent.verticalCenter
             spacing: Theme.spacingM
 
-            DankButton {
+            DButton {
                 text: I18n.tr("Reset Position")
                 backgroundColor: Theme.surfaceHover
                 textColor: Theme.surfaceText
@@ -107,7 +108,7 @@ Column {
                 }
             }
 
-            DankButton {
+            DButton {
                 text: I18n.tr("Reset Size")
                 backgroundColor: Theme.surfaceHover
                 textColor: Theme.surfaceText
